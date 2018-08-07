@@ -45,3 +45,7 @@ IBM Cloud is the name for all IBM Cloud offerings. In this course we will concen
 
 • **Watson IoT Platform** – among other functionalities it provides a scalable, open standard (MQTT) based publish-subscribe messaging hub for integration of IoT devices
 
+Please follow these instructions:
+
+1. Open the following PDF and follow the instructions for creating an IBM Cloud account and a NodeRED Boilerplate
+https://developer.ibm.com/code/howtos/how-to-create-an-internet-of-things-platform-starter-application
