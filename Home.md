@@ -2,8 +2,11 @@ Welcome to the KnowledgeCollection wiki!
 
 # Technology in used
 ## 1. Data storage solutions
+
 There exist various options for data storage. Each one has its own advantages and disadvantages. 
+
 ![Data storage solutions](https://github.com/haianhgcs/Python/blob/master/Wiki/images/Tech1.PNG "data storage solutions")
+
 ## 2. Apache Spark
 * Open Source
     - Spark a top-level Apache Project
@@ -46,6 +49,11 @@ IBM Cloud is the name for all IBM Cloud offerings. In this course we will concen
 • **Watson IoT Platform** – among other functionalities it provides a scalable, open standard (MQTT) based publish-subscribe messaging hub for integration of IoT devices
 
 Please follow these instructions:
-
-1. Open the following PDF and follow the instructions for creating an IBM Cloud account and a NodeRED Boilerplate
+Open the following PDF and follow the instructions for creating an IBM Cloud account and a NodeRED Boilerplate
 https://developer.ibm.com/code/howtos/how-to-create-an-internet-of-things-platform-starter-application
+
+## Setup the ApacheSpark and Jupyter based Data Science Experience Workbench
+
+https://github.com/romeokienzler/developerWorks/blob/master/coursera/createDSX.pdf
+
+https://github.com/romeokienzler/developerWorks/blob/master/coursera/createNotebook.pdf
