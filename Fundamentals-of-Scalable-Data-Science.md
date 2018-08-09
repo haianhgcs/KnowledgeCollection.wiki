@@ -157,3 +157,54 @@ This decision matrix summarizes some of the key considerations and how they're a
 * R and Python, in contrast, are very rich in libraries that support a data scientist. 
 
 * And in Python, the famous pandas, NumPy, and SciPy libraries are commonly used among data scientists. But unfortunately, all those libraries are not parallelized. So unless you are using the ApacheSpark API you are only running on a single machine. 
+
+The topic of programming language and data stores are already covered in the previous modules we are ready to explore Para-programming on Apache Spark. 
+
+# 4. Functional Programming basics
+Functional programming, or FP, makes use of the mathematical concept called "lambda calculus". To keep it very simple, it basically says that every computation can be expressed as an anonymous function which is applied to a data set. Lambda Calculus is too incomplete which basically means that you can convert any program into a pure function of program using Lambda Calculus.
+
+## Functional Programming (FP)
+* Mathematical concept of "Lambda Calculus"
+* 1st implementation was LISP in the 50s
+* Haskell is part of every computer science curriculum since the 90s
+* Scala most recent representation
+   - supports procedural and object oriented programming paradigms, so it is really flexible
+* Python, R and Java also support some rudimentary FP principles. 
+
+## Functions
+![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun20.PNG)
+
+In procedural or object-oriented programming paradigms, you would have to iterate over the list and then increment each element. 
+
+But in functional programming, the computation basically is sent to the data, and this makes it very easy to parallelize. So how does parallelization work on Apache Spark? Basically we just take the function and apply it to the data. But now, let's consider that a data set is so big that we have to distribute it on multiple notes. 
+
+![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun21.PNG)
+
+## Parallelization
+This can be done using HTFS the Hadoop distributed file system as mentioned in the previous lecture. And by using RDDs, your data automatically gets distributed among the main memory and disk storage of the cluster nodes in an Apache Spark cluster. 
+
+![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun22.PNG)
+
+Now, we sent the function over the network to all Apache Spark worker nodes, and apply to subsets of the data on each of the worker nodes. The final result is the same as it would have applied the function on only a single node. 
+
+![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun23.PNG)
+
+But note, this case our function was running three times in parallel without requiring changes to the function or code. 
+So let's have a look how to do this using Python. 
+
+Again, let's create a new Python notebook in the data science experience. 
+
+![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun24.PNG)
+
+In order to send this function to the data, we can use the **map** function of the RDD. This function allows us to pass a function as parameter to it. The **lambda** literal in Python, creates an anonymous inner function in line. 
+This way we define a function which takes a parameter x and then computes something with it. In this example, we increment the value by 1. There is no need to return the value because this expression will be evaluated by the Python compiler and returned. 
+
+Let's have a look at the first 10 elements. 
+We can see that every entry has been incremented by one as expected. Now, let's consider a slightly more advanced example. Imagine, you want to aggregate data from a list. In other words, you want to sum up all elements in that list. This is also known as Gaussian sum, with a closed form on n(n-1)/2. But let's implement it the naive way using Spark. 
+
+So first, we create a list containing the integers from 1 to 100. Now we tell Spark to apply the reduce function which basically rolls up the list from left to right. Variable a, contains the intermediate sum, and variable b stands for a next element in the list, which basically just sums up everything. Until now, no computations were performed because Spark is using lazy evaluation, which means only computations needed are executed. By calling collect on the RDD, spark discovers that the computation of the reduced function actually is needed, and performs the computations. 
+As you can see here, the result is 5050. 
+
+### Summary
+* Now you have seen how Spark capable of quickly working through big data, by lambda calculus distributing work between workers and parallelized computations. 
+* All spark programs implemented this way are inherently parallel, so it doesn't matter if you analyze one kilobyte or one petabyte of data. Just add additional workers to Spark cluster and you're done. 
