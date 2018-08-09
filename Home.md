@@ -5,7 +5,7 @@ Welcome to the KnowledgeCollection wiki!
 
 There exist various options for data storage. Each one has its own advantages and disadvantages. 
 
-![Data storage solutions](https://github.com/haianhgcs/Python/blob/master/Wiki/images/Tech1.PNG "data storage solutions")
+![Data storage solutions](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Tech1.PNG "data storage solutions")
 
 ## 2. Apache Spark
 * Open Source
