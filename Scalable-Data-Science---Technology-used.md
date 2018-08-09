@@ -148,14 +148,12 @@ This decision matrix summarizes some of the key considerations and how they're a
 
 ![Programming language](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun19.PNG)
 
-8:28
-Scala and Java have complete API support with the ApacheSpark. So in case you want, for example, to use a craft processing engine for draft x, there is no way of using it in our Python. In contrast to R and Python, Scala and Java are more complex to learn. As you have seen Java is a very language and in my opinion you should only it if theres no other choice. Python and R on the other hand are very easy to use and interpret. This is specially cruel for python but R can also be learned in a very short timeframe Java and Scala usually perform better than R and Python. Scala is one of the fastest languages and is only surpassed by C and C++. When it comes to third party libraries that support data signs that tries on the java virtual machine is still limited although catching up. 
+* Scala and Java have complete API support with the ApacheSpark. So in case you want, for example, to use a craft processing engine for draft x, there is no way of using it in our Python. 
 
-9:24
-So, for example indy for J and indy for S are provided the functionality of the famous python, non pi library but for say we R and Python, in contrast, are very rich in libraries that support a data scientist. 
+* In contrast to R and Python, Scala and Java are more complex to learn. As you have seen Java is a very language and in my opinion you should only it if there's no other choice. Python and R on the other hand are very easy to use and interpret. This is specially cruel for python but R can also be learned in a very short time frame 
 
-9:38
-And in Python, the famous pandas, NumPy, and SciPy libraries are commonly used among data scientists. But unfortunately, all those libraries are not parallelized. So unless you are using the ApacheSpark API you are only running on a single machine. 
+* Java and Scala usually perform better than R and Python. Scala is one of the fastest languages and is only surpassed by C and C++. When it comes to third party libraries that support data signs that tries on the java virtual machine is still limited although catching up. 
 
-9:57
-So in the next video, we'll get our hands dirty and actually learn how to compute on oddities using the oddity functional programming API in order to create distributed parallel data processing chops. 
+* R and Python, in contrast, are very rich in libraries that support a data scientist. 
+
+* And in Python, the famous pandas, NumPy, and SciPy libraries are commonly used among data scientists. But unfortunately, all those libraries are not parallelized. So unless you are using the ApacheSpark API you are only running on a single machine. 
