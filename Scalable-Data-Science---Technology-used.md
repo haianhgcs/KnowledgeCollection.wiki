@@ -70,6 +70,8 @@ Let's create an RDD using Python. The spark context available in the SC variable
 * Let's call the count function. This triggers the execution of a spark trip which gets divided into individual spark tasks. Those spark tasks are executed in parallel on the cluster using this spark executor JVMs. Now let's look at the first ten elements of this RDD. As expected, we get a list from 0 to 9. 
 * Finally, we copy the complete contents of the list to the local ApacheSpark driver JVM using the collect function. Note that you should do this only for very small RDDs, otherwise your driver JVM will crash with an out of memory error. 
 
+![Data storage solutions](https://github.com/haianhgcs/KnowledgeCollection/blob/master/Wiki/images/Fun13.PNG)
+
 ## Summary
 * ApacheSpark programs are implicitly parallel. Other programming becomes easy when using ApacheSpark because when using the RDD API you simply can't write non parallel programs. 
 * Same coe can process 1 KB or 1PB - It doesn't matter how much data you process, the program always stays the same. 
